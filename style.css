@@ -5,7 +5,7 @@ body {
 background: linear-gradient(90deg, rgba(57, 155, 42, 1) 0%, rgba(87, 169, 199, 1) 100%, rgba(237, 221, 83, 1) 100%);
    nav ul li {
         list-style-type: none;
+        display: inline;
+        margin-right: 10px;
+        margin-left: 10px;
     }
-display: inline;
- margin-right: 10px;
- margin-left: 10px;
