@@ -282,4 +282,23 @@ ujde
 miss mooi menu
 
 </details>
+
+<details>
+<summary>04-12-2026 13:47:19 (UTC+01:00) | Run | Tuur06 | 2 gewijzigde bestanden (+8/−9)</summary>
+
+- **Uitgevoerd door:** Tuur06
+- **Branch:** main
+- **Websitebestanden na deze actie:** 5
+- **Vorige opgeslagen versie:** [ae8cbf9652c3f3cf59ece724db90ba73a60f34a8](https://github.com/Tuur06/weekopdracht5/commit/ae8cbf9652c3f3cf59ece724db90ba73a60f34a8)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 1 | 8 |
+| style.css | Aangepast | 7 | 1 |
+
+**Verwachting voor Run**
+
+mooi menu?
+
+</details>
 <!-- arhc-weblab:log:end -->
