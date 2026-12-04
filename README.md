@@ -264,4 +264,22 @@ idk
 ujde
 
 </details>
+
+<details>
+<summary>04-12-2026 13:45:45 (UTC+01:00) | Run | Tuur06 | 1 gewijzigde bestanden (+6/−0)</summary>
+
+- **Uitgevoerd door:** Tuur06
+- **Branch:** main
+- **Websitebestanden na deze actie:** 5
+- **Vorige opgeslagen versie:** [a9040dde332f39701aae2fdd72bc7642731242cf](https://github.com/Tuur06/weekopdracht5/commit/a9040dde332f39701aae2fdd72bc7642731242cf)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 6 | 0 |
+
+**Verwachting voor Run**
+
+miss mooi menu
+
+</details>
 <!-- arhc-weblab:log:end -->
