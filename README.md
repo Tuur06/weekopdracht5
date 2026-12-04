@@ -142,4 +142,25 @@ plaatsje
 plaatje
 
 </details>
+
+<details>
+<summary>04-12-2026 11:45:14 (UTC+01:00) | Run | Tuur06 | 2 gewijzigde bestanden (+1/−1; 1 binair)</summary>
+
+- **Uitgevoerd door:** Tuur06
+- **Branch:** main
+- **Websitebestanden na deze actie:** 4
+- **Vorige opgeslagen versie:** [0c9bc161d658ad926374d88721e8582eba8eaa49](https://github.com/Tuur06/weekopdracht5/commit/0c9bc161d658ad926374d88721e8582eba8eaa49)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| ijsvoetbal.jpeg | Nieuw (binair) | — | — |
+| index.html | Aangepast | 1 | 1 |
+
+Binaire bestanden hebben geen regelverschil; — betekent niet van toepassing.
+
+**Verwachting voor Run**
+
+plaatje
+
+</details>
 <!-- arhc-weblab:log:end -->
