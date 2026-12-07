@@ -14,3 +14,16 @@ nav ul li {
 .Titel home pagina {
   text-align: Center;
 }
+main {
+    display: flex;
+}
+
+section {
+    width: 70%;
+    background-color: lightblue;
+}
+
+aside {
+    width: 30%;
+    background-color: lightgreen;
+}
